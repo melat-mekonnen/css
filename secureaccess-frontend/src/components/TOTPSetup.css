@@ -1,0 +1,59 @@
+.totp-setup {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 2px solid #667eea;
+}
+
+.totp-setup h3 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.qr-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+}
+
+.qr-code {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.totp-instructions {
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.totp-instructions h4 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.totp-instructions ol {
+  margin-left: 1.5rem;
+  color: #666;
+}
+
+.totp-instructions ul {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.totp-url {
+  font-size: 0.875rem;
+}
+
+
+
+
+
+
+
+
